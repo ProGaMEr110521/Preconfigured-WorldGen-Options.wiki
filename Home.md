@@ -1,9 +1,3 @@
-# [PWgO] Preconfiguired WorldGen Options
-
-Mod was created specially for **Minecraft: Below Zero modpack**, because players rarely read the entire description.
-This mod is intended to solve my problem: default world generation type doesn't feel snowy enough so to make it as i want player has to set world generation type to single biome with
-snowy taiga and some structure generation settings additionally disabled.
-
 # How to configure it?
 
 In config directory of the game there will be file `preconfigured_worldgen_options-common.toml`, open it and there will be this:
